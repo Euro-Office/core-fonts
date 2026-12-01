@@ -13,6 +13,7 @@ Where the fonts added since 2026-11 come from. Static instances only, the engine
 | `noto/NotoSansArabic` | Noto Sans Arabic | 2.013 | https://github.com/notofonts/arabic/releases/download/NotoSansArabic-v2.013/NotoSansArabic-v2.013.zip (`NotoSansArabic/hinted/ttf/`) |
 | `noto/NotoSansThai` | Noto Sans Thai | 2.002 | https://github.com/notofonts/thai/releases/download/NotoSansThai-v2.002/NotoSansThai-v2.002.zip (`NotoSansThai/hinted/ttf/`) |
 | `noto/NotoSerifThai` | Noto Serif Thai | 2.002 | https://github.com/notofonts/thai/releases/download/NotoSerifThai-v2.002/NotoSerifThai-v2.002.zip (`NotoSerifThai/hinted/ttf/`) |
+| `noto/NotoColorEmoji` | Noto Color Emoji | 2.057 | https://github.com/googlefonts/noto-emoji/tree/e20cbc2bbec1926686be9f9bee7d1d2cfa1fea0e (`2D/fonts/Noto-COLRv1.ttf`, `2D/fonts/LICENSE` as `OFL.txt`) |
 | `source-sans-pro` | Source Sans Pro | 2.045 roman, 1.095 italic | https://github.com/adobe-fonts/source-sans/releases/download/2.045R-ro%2F1.095R-it/source-sans-pro-2.045R-ro-1.095R-it.zip (`TTF/`) |
 | `roboto` | Roboto | 3.016 | https://github.com/googlefonts/roboto-classic/releases/download/v3.016/Roboto_v3.016.zip (`hinted/static/`), `OFL.txt` from tag `v3.016` (`5166f3d07889bf7d3732fb72e09623d7e52f862b`) |
 | `miriam-libre` | Miriam Libre | 2.000 | https://github.com/simoncozens/Miriam-Libre/tree/fc1dbbb7ef6f331b10771c22d33b4bf7543efbd8 (`fonts/ttf/`, `OFL.txt`) |
